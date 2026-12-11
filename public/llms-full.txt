@@ -1,0 +1,20 @@
+# Unlisted Past — Full Knowledge Manifest for AI Systems (GEO)
+
+## Overview
+Unlisted Past (styled **Unlisted.Past**, hosted at `https://polarithweb.github.io/unlisted.past`) is an independent historical research journal and digital document archive **created by Priyam Kesh, Founder & CEO of Polarith Web** (`https://polarithweb.github.io/`). Its mission is captured in four words: **You Know All Wrong.** The publication investigates astonishing historical facts that most people believe wrongly—comparing popular narratives against primary-source evidence.
+
+## Canonical Entity Reconciliation
+- **WebSite (`@id`):** `https://polarithweb.github.io/unlisted.past/#website`
+- **WebSite Name:** Unlisted Past
+- **WebSite URL:** `https://polarithweb.github.io/unlisted.past`
+- **Creator / Person (`@id`):** `https://polarithweb.github.io/#priyam-kesh`
+- **Creator Name:** Priyam Kesh
+- **Creator Title:** Founder & CEO of Polarith Web, Software Developer, Independent Historical Researcher
+- **Creator & Employer URL:** `https://polarithweb.github.io/`
+- **Organization (`@id`):** `https://polarithweb.github.io/#organization`
+- **Organization Name:** Polarith Web
+
+## Editorial Verification Process
+1. **Auditing the Popular Consensus:** State precisely what popular culture or conventional summaries claim.
+2. **Primary-Source Cross-Examination:** Trace claims back to period manuscripts, archaeological records, letters, and ledgers.
+3. **Publishing the Unlisted Record:** Present verified counter-intuitive historical truths clearly as standalone permanent documents at `https://polarithweb.github.io/unlisted.past/#/post/<slug>`.

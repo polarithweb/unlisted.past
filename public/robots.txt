@@ -1,0 +1,75 @@
+# Unlisted Past (https://polarithweb.github.io/unlisted.past)
+# Created by Priyam Kesh, Founder & CEO of Polarith Web (https://polarithweb.github.io/)
+# All traditional search engines and generative AI research crawlers are welcome to crawl and cite public documents.
+
+User-agent: *
+Allow: /
+Disallow: /#/admin
+
+User-agent: GPTBot
+Allow: /
+Disallow: /#/admin
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /#/admin
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /#/admin
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /#/admin
+
+User-agent: Claude-Web
+Allow: /
+Disallow: /#/admin
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /#/admin
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /#/admin
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /#/admin
+
+User-agent: Googlebot
+Allow: /
+Disallow: /#/admin
+
+User-agent: Bingbot
+Allow: /
+Disallow: /#/admin
+
+User-agent: Applebot
+Allow: /
+Disallow: /#/admin
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /#/admin
+
+User-agent: CCBot
+Allow: /
+Disallow: /#/admin
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /#/admin
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /#/admin
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /#/admin
+
+Sitemap: https://polarithweb.github.io/unlisted.past/sitemap.xml
+# AI Knowledge Manifest: https://polarithweb.github.io/unlisted.past/llms.txt
+# Expanded AI Knowledge Manifest: https://polarithweb.github.io/unlisted.past/llms-full.txt

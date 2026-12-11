@@ -1,0 +1,169 @@
+{
+  "entities": {
+    "Article": {
+      "title": "Article",
+      "description": "An archival historical essay published on Unlisted.Past with rich-text body and complete SEO metadata.",
+      "type": "object",
+      "properties": {
+        "slug": {
+          "type": "string",
+          "description": "URL-safe unique identifier used as both the document ID and the /#/post/:slug route.",
+          "minLength": 2,
+          "maxLength": 120,
+          "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        },
+        "title": {
+          "type": "string",
+          "description": "Primary editorial headline.",
+          "minLength": 3,
+          "maxLength": 180
+        },
+        "subtitle": {
+          "type": "string",
+          "description": "Optional editorial deck or 'Common Myth' hook.",
+          "maxLength": 320
+        },
+        "mythClaim": {
+          "type": "string",
+          "description": "Optional summary of what most people wrongly believe.",
+          "maxLength": 320
+        },
+        "contentHtml": {
+          "type": "string",
+          "description": "Sanitized HTML body of the historical dispatch.",
+          "minLength": 10,
+          "maxLength": 250000
+        },
+        "excerpt": {
+          "type": "string",
+          "description": "Concise plain-text summary displayed on archive listings.",
+          "maxLength": 500
+        },
+        "coverImageUrl": {
+          "type": "string",
+          "description": "Optional HTTPS URL for the article cover image.",
+          "maxLength": 1000
+        },
+        "coverImageAlt": {
+          "type": "string",
+          "description": "Descriptive alternative text for accessibility and image SEO.",
+          "maxLength": 240
+        },
+        "coverImageCaption": {
+          "type": "string",
+          "description": "Optional archival figure caption displayed under the cover image.",
+          "maxLength": 300
+        },
+        "era": {
+          "type": "string",
+          "description": "Historical era classification.",
+          "enum": [
+            "Ancient World",
+            "Medieval",
+            "Early Modern",
+            "Modern Era",
+            "Unlisted Science",
+            "Global Archive"
+          ]
+        },
+        "topic": {
+          "type": "string",
+          "description": "Subject category or archival department.",
+          "minLength": 2,
+          "maxLength": 60
+        },
+        "authorName": {
+          "type": "string",
+          "description": "Author attribution (defaults to Priyam Kesh).",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "readingTimeMinutes": {
+          "type": "number",
+          "description": "Estimated reading time in minutes."
+        },
+        "wordCount": {
+          "type": "number",
+          "description": "Computed word count of the essay body."
+        },
+        "seoTitle": {
+          "type": "string",
+          "description": "Custom search-engine title override.",
+          "maxLength": 120
+        },
+        "metaDescription": {
+          "type": "string",
+          "description": "Custom search-engine meta description.",
+          "maxLength": 320
+        },
+        "focusKeyword": {
+          "type": "string",
+          "description": "Primary target SEO keyword or keyphrase.",
+          "maxLength": 100
+        },
+        "keywords": {
+          "type": "array",
+          "description": "Bounded list of up to 15 SEO keywords and archival index terms."
+        },
+        "canonicalUrl": {
+          "type": "string",
+          "description": "Optional explicit canonical URL override.",
+          "maxLength": 1000
+        },
+        "robotsIndex": {
+          "type": "boolean",
+          "description": "Controls whether search engines should index the article."
+        },
+        "status": {
+          "type": "string",
+          "description": "Publication lifecycle status.",
+          "enum": ["draft", "published"]
+        },
+        "featured": {
+          "type": "boolean",
+          "description": "Marks the essay as the lead dispatch on the front page."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of initial creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the latest revision."
+        },
+        "publishedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Timestamp of publication (or null while in draft)."
+        }
+      },
+      "required": [
+        "slug",
+        "title",
+        "contentHtml",
+        "excerpt",
+        "era",
+        "topic",
+        "authorName",
+        "readingTimeMinutes",
+        "wordCount",
+        "keywords",
+        "robotsIndex",
+        "status",
+        "featured",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/posts/{slug}": {
+      "schema": {
+        "$ref": "#/entities/Article"
+      },
+      "description": "Stores published and draft historical essays keyed by their validated URL slug."
+    }
+  }
+}

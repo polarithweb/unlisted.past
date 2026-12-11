@@ -1,0 +1,6 @@
+{
+  "name": "Unlisted.Past",
+  "description": "Unlisted.Past — An independent historical research journal by Priyam Kesh (Developer of Polarith Web) uncovering mind-blowing historical facts most people know wrong. You Know All Wrong.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
